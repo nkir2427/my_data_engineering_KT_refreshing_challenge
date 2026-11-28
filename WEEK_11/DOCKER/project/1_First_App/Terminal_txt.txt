@@ -1,0 +1,137 @@
+PS D:\docker> pip install uv
+WARNING: Ignoring invalid distribution ~atplotlib (C:\Users\User\anaconda3\Lib\site-packages)
+Requirement already satisfied: uv in c:\users\user\anaconda3\lib\site-packages (0.13.9)
+WARNING: Ignoring invalid distribution ~atplotlib (C:\Users\User\anaconda3\Lib\site-packages)
+WARNING: Ignoring invalid distribution ~atplotlib (C:\Users\User\anaconda3\Lib\site-packages)
+PS D:\docker> cd project/1_First_App
+PS D:\docker\project\1_First_App> uv init
+Initialized project `1-first-app`
+PS D:\docker\project\1_First_App> docker build -t first_python_app
+ERROR: docker: 'docker buildx build' requires 1 argument
+
+Usage:  docker buildx build [OPTIONS] PATH | URL | -
+
+Run 'docker buildx build --help' for more information
+
+What's next:
+    Debug this build failure with Gordon → docker ai "help me fix this build failure"
+PS D:\docker\project\1_First_App> docker build -t first_python_app .
+[+] Building 5.7s (8/8) FINISHED                                                  docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                              0.0s
+ => => transferring dockerfile: 394B                                                              0.0s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                3.0s
+ => [internal] load .dockerignore                                                                 0.0s
+ => => transferring context: 2B                                                                   0.0s
+ => [1/3] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665e  0.1s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665e  0.1s
+ => [internal] load build context                                                                 0.1s
+ => => transferring context: 1.55kB                                                               0.0s
+ => CACHED [2/3] WORKDIR /app                                                                     0.0s
+ => [3/3] COPY . /app                                                                             0.1s
+ => exporting to image                                                                            2.1s
+ => => exporting layers                                                                           0.3s
+ => => exporting manifest sha256:c29a23b8aebed14b2898dda0dce91fd04f759b932b19fe8e771b18b81c6b930  0.1s
+ => => exporting config sha256:3000345257b55796b48aca93e78bcd15bb4610d4ea9942d5501154c6fec15334   0.1s
+ => => exporting attestation manifest sha256:7a038c580418681ed7ba66ca7245e883159259636bcdfc4c728  0.1s
+ => => exporting manifest list sha256:9816b3a3eeafe8c27c696a9ca0213744f4f43681336c40c505db71ee70  0.0s
+ => => naming to docker.io/library/first_python_app:latest                                        0.0s
+ => => unpacking to docker.io/library/first_python_app:latest                                     1.4s
+PS D:\docker\project\1_First_App> docker build -t first_python_app:v1 .
+[+] Building 2.0s (8/8) FINISHED                                                  docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                              0.0s
+ => => transferring dockerfile: 394B                                                              0.0s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                1.4s
+ => [internal] load .dockerignore                                                                 0.0s
+ => => transferring context: 2B                                                                   0.0s
+ => [1/3] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665e  0.1s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665e  0.1s
+ => [internal] load build context                                                                 0.1s
+ => => transferring context: 1.19kB                                                               0.0s
+ => CACHED [2/3] WORKDIR /app                                                                     0.0s
+ => CACHED [3/3] COPY . /app                                                                      0.0s
+ => exporting to image                                                                            0.2s
+ => => exporting layers                                                                           0.0s
+ => => exporting manifest sha256:c29a23b8aebed14b2898dda0dce91fd04f759b932b19fe8e771b18b81c6b930  0.0s
+ => => exporting config sha256:3000345257b55796b48aca93e78bcd15bb4610d4ea9942d5501154c6fec15334   0.0s
+ => => exporting attestation manifest sha256:345cecfdc0909867ddbb2337f02ccd316138b7e4d72a28e3963  0.0s
+ => => exporting manifest list sha256:fb02cd9e899bac26ffb6211d2f268dbcc1aaa96c1eb40b0829f107be22  0.1s
+ => => naming to docker.io/library/first_python_app:v1                                            0.0s
+ => => unpacking to docker.io/library/first_python_app:v1                                         0.0s
+PS D:\docker\project\1_First_App> docker run --name first_python_container first_python_app
+Hey bro,this app will run in the container
+PS D:\docker\project\1_First_App> PS D:\docker> pip install uv
+WARNING: Ignoring invalid distribution ~atplotlib (C:\Users\User\anaconda3\Lib\site-packages)
+Requirement already satisfied: uv in c:\users\user\anaconda3\lib\site-packages (0.13.9)
+WARNING: Ignoring invalid distribution ~atplotlib (C:\Users\User\anaconda3\Lib\site-packages)
+WARNING: Ignoring invalid distribution ~atplotlib (C:\Users\User\anaconda3\Lib\site-packages)
+PS D:\docker> cd project/1_First_App
+PS D:\docker\project\1_First_App> uv init
+Initialized project `1-first-app`
+PS D:\docker\project\1_First_App> docker build -t first_python_app
+ERROR: docker: 'docker buildx build' requires 1 argument
+
+Usage:  docker buildx build [OPTIONS] PATH | URL | -
+
+Run 'docker buildx build --help' for more information
+
+What's next:
+    Debug this build failure with Gordon → docker ai "help me fix this build failure"
+PS D:\docker\project\1_First_App> docker build -t first_python_app .
+[+] Building 5.7s (8/8) FINISHED                                                  docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                              0.0s
+ => => transferring dockerfile: 394B                                                              0.0s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                3.0s
+ => [internal] load .dockerignore                                                                 0.0s
+ => => transferring context: 2B                                                                   0.0s
+ => [1/3] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665e  0.1s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665e  0.1s
+ => [internal] load build context                                                                 0.1s
+ => => transferring context: 1.55kB                                                               0.0s
+ => CACHED [2/3] WORKDIR /app                                                                     0.0s
+ => [3/3] COPY . /app                                                                             0.1s
+ => exporting to image                                                                            2.1s
+ => => exporting layers                                                                           0.3s
+ => => exporting manifest sha256:c29a23b8aebed14b2898dda0dce91fd04f759b932b19fe8e771b18b81c6b930  0.1s
+ => => exporting config sha256:3000345257b55796b48aca93e78bcd15bb4610d4ea9942d5501154c6fec15334   0.1s
+ => => exporting attestation manifest sha256:7a038c580418681ed7ba66ca7245e883159259636bcdfc4c728  0.1s
+ => => exporting manifest list sha256:9816b3a3eeafe8c27c696a9ca0213744f4f43681336c40c505db71ee70  0.0s
+ => => naming to docker.io/library/first_python_app:latest                                        0.0s
+ => => unpacking to docker.io/library/first_python_app:latest                                     1.4s
+PS D:\docker\project\1_First_App> docker build -t first_python_app:v1 .
+[+] Building 2.0s (8/8) FINISHED                                                  docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                              0.0s
+ => => transferring dockerfile: 394B                                                              0.0s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                1.4s
+ => [internal] load .dockerignore                                                                 0.0s
+ => => transferring context: 2B                                                                   0.0s
+ => [1/3] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665e  0.1s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665e  0.1s
+ => [internal] load build context                                                                 0.1s
+ => => transferring context: 1.19kB                                                               0.0s
+ => CACHED [2/3] WORKDIR /app                                                                     0.0s
+ => CACHED [3/3] COPY . /app                                                                      0.0s
+ => exporting to image                                                                            0.2s
+ => => exporting layers                                                                           0.0s
+ => => exporting manifest sha256:c29a23b8aebed14b2898dda0dce91fd04f759b932b19fe8e771b18b81c6b930  0.0s
+ => => exporting config sha256:3000345257b55796b48aca93e78bcd15bb4610d4ea9942d5501154c6fec15334   0.0s
+ => => exporting attestation manifest sha256:345cecfdc0909867ddbb2337f02ccd316138b7e4d72a28e3963  0.0s
+ => => exporting manifest list sha256:fb02cd9e899bac26ffb6211d2f268dbcc1aaa96c1eb40b0829f107be22  0.1s
+ => => naming to docker.io/library/first_python_app:v1                                            0.0s
+ => => unpacking to docker.io/library/first_python_app:v1                                         0.0s
+PS D:\docker\project\1_First_App> docker run --name first_python_container first_python_app
+Hey bro,this app will run in the container
+PS D:\docker\project\1_First_App> docker run -it --name first_python_container first_python_app /bin/sh
+# ls
+Dockerfile  app.py
+# 
+PS D:\docker> docker stop aa855365506f
+aa855365506f
+PS D:\docker> docker rm aa855365506f
+aa855365506f
+PS D:\docker> docker rmi first_python_app
+Untagged: first_python_app:latest
+Deleted: sha256:9816b3a3eeafe8c27c696a9ca0213744f4f43681336c40c505db71ee70965039
+PS D:\docker> docker image ls
+                        i Info →   U  In Use
+IMAGE   ID             DISK USAGE
+PS D:\docker> 
