@@ -1,0 +1,648 @@
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS D:\docker> 
+ *  History restored 
+
+. : File C:\Users\User\Documents\WindowsPowerShell\profile.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:3
++ . 'C:\Users\User\Documents\WindowsPowerShell\profile.ps1'
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS D:\docker> 
+ *  History restored 
+
+. : File C:\Users\User\Documents\WindowsPowerShell\profile.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:3
++ . 'C:\Users\User\Documents\WindowsPowerShell\profile.ps1'
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS D:\docker> cd C:\Users\User\Documents\experiment_2\codes\data_analytics
+PS C:\Users\User\Documents\experiment_2\codes\data_analytics> conda env list
+
+# conda environments:
+#
+base                   C:\Users\User\anaconda3
+auto_qml_env           C:\Users\User\anaconda3\envs\auto_qml_env
+autoqml_compat         C:\Users\User\anaconda3\envs\autoqml_coconda activate ml_env_pl
+autoqml_researh        C:\Users\User\anaconda3\envs\autoqml_researh
+CondaError: Run 'conda init' before 'conda activate'ml_env
+ml_env_pl              C:\Users\User\anaconda3\envs\ml_env_pl
+PS C:\Users\User\Documents\experiment_2\codes\data_analytics> conda activate env ml_env_pl
+my_new_ml_env          C:\Users\User\anaconda3\envs\my_new_ml_env
+CondaError: Run 'conda init' before 'conda activate'my_pv_test_env
+research_env           C:\Users\User\anaconda3\envs\research_env
+PS C:\Users\User\Documents\experiment_2\codes\data_analytics> .\ml_env_pl\Scripts\Activate.ps1
+.\ml_env_pl\Scripts\Activate.ps1 : The term '.\ml_env_pl\Scripts\Activate.ps1' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct 
+and try again.         C:\Users\User\anaconda3\envs\tpot_env
+At line:1 char:1
++ .\ml_env_pl\Scripts\Activate.ps1ent_2\codes\data_analytics> 
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.\ml_env_pl\Scripts\Activate.ps1:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\User\Documents\experiment_2\codes\data_analytics> conda activate ml_env_pl
+
+CondaError: Run 'conda init' before 'conda activate'
+
+PS C:\Users\User\Documents\experiment_2\codes\data_analytics> 
+ *  History restored 
+
+. : File C:\Users\User\Documents\WindowsPowerShell\profile.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:3
++ . 'C:\Users\User\Documents\WindowsPowerShell\profile.ps1'
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS D:\docker> cd D:\An-open-acoustic-features-benchmark-for-industrial-machine-fault-diagnosis_Dataset\codes\python\data_validation
+PS D:\An-open-acoustic-features-benchmark-for-industrial-machine-fault-diagnosis_Dataset\codes\python\data_validation> ls
+
+
+    Directory: D:\An-open-acoustic-features-benchmark-for-industrial-machine-fault-diagnosis_Dataset\codes\python\data_validation
+
+
+Mode                 LastWriteTime         Length Name                                                                                                                                          
+----                 -------------         ------ ----                                                                                                                                          
+-a----         12/3/2026   8:51 AM           1187 check_duplicate_records.py                                                                                                                    
+-a----         12/3/2026   8:51 AM            857 check_missing_values.py                                                                                                                       
+-a----         12/3/2026   8:51 AM           2834 common.py                                                                                                                                     
+-a----         12/3/2026   8:51 AM            430 generate_checksums.py                                                                                                                         
+-a----         12/3/2026   8:51 AM            901 generate_file_inventory.py                                                                                                                    
+-a----         12/3/2026   8:51 AM           1473 grouped_data_splitting.py                                                                                                                     
+-a----         12/3/2026   8:51 AM            434 load_dataset_example.py                                                                                                                       
+-a----         12/3/2026   8:51 AM           2646 README.md                                                                                                                                     
+-a----         12/3/2026   8:51 AM             26 requirements.txt                                                                                                                              
+-a----         12/3/2026   8:51 AM           1021 verify_checksums.py                                                                                                                           
+
+
+PS D:\An-open-acoustic-features-benchmark-for-industrial-machine-fault-diagnosis_Dataset\codes\python\data_validation> python check_missing_values.py 'C:\Users\User\Documents\experiment_2\Data_set_copy1'
+Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+PS D:\An-open-acoustic-features-benchmark-for-industrial-machine-fault-diagnosis_Dataset\codes\python\data_validation> 
+ *  History restored 
+
+. : File C:\Users\User\Documents\WindowsPowerShell\profile.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at 
+https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:3
++ . 'C:\Users\User\Documents\WindowsPowerShell\profile.ps1'
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS D:\docker> 
+ *  History restored 
+
+. : File C:\Users\User\Documents\WindowsPowerShell\profile.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at 
+https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:3
++ . 'C:\Users\User\Documents\WindowsPowerShell\profile.ps1'
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS D:\docker> cd project
+PS D:\docker\project> cd 3.Docker_App_Network
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/ .
+ERROR: docker: 'docker buildx build' requires 1 argument
+
+Usage:  docker buildx build [OPTIONS] PATH | URL | -
+
+Run 'docker buildx build --help' for more information
+
+What's next:
+    Debug this build failure with Gordon → docker ai "help me fix this build failure"
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/. 
+[+] Building 0.3s (1/1) FINISHED                                                                       docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                   0.1s
+ => => transferring dockerfile: 2B                                                                                     0.0s
+ERROR: failed to build: failed to solve: failed to read dockerfile: open Dockerfile: no such file or directory
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/kj1kthor7jdu3xcvqn7n44l6l
+
+What's next:
+    Debug this build failure with Gordon → docker ai "help me fix this build failure"
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/.
+[+] Building 0.2s (1/1) FINISHED                                                                                                                                            docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                                                        0.0s
+ => => transferring dockerfile: 2B                                                                                                                                                          0.0s
+ERROR: failed to build: failed to solve: failed to read dockerfile: open Dockerfile: no such file or directory
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/1kx5u5pr5wcg00fl42um8gtld
+
+What's next:
+    Debug this build failure with Gordon → docker ai "help me fix this build failure"
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/.
+[+] Building 0.2s (1/1) FINISHED                                       docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                   0.0s
+ => => transferring dockerfile: 2B                                                     0.0s
+ERROR: failed to build: failed to solve: failed to read dockerfile: open Dockerfile: no such file or directory
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/hym5r0czqfoqrucfg4mymij1w
+
+What's next:
+    Debug this build failure with Gordon → docker ai "help me fix this build failure"
+PS D:\docker\project\3.Docker_App_Network> ;S
+S : The term 'S' is not recognized as the name of a cmdlet, function, script file, or 
+operable program. Check the spelling of the name, or if a path was included, verify that 
+the path is correct and try again.
+At line:1 char:2
++ ;S
++  ~
+    + CategoryInfo          : ObjectNotFound: (S:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS D:\docker\project\3.Docker_App_Network> LS
+
+
+    Directory: D:\docker\project\3.Docker_App_Network
+
+
+Mode                 LastWriteTime         Length Name                                     
+----                 -------------         ------ ----                                     
+d-----         12/4/2026  11:45 AM                MySQL                                    
+-a----         12/4/2026  11:55 AM            321 Dockerfile                               
+
+
+PS D:\docker\project\3.Docker_App_Network> ls
+
+
+    Directory: D:\docker\project\3.Docker_App_Network
+
+
+Mode                 LastWriteTime         Length Name                                     
+----                 -------------         ------ ----                                     
+d-----         12/4/2026  11:45 AM                MySQL                                    
+-a----         12/4/2026  11:55 AM            321 Dockerfile                               
+
+
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/.
+[+] Building 100.8s (7/7) FINISHED                                                                                                          docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                        0.0s
+ => => transferring dockerfile: 360B                                                                                                                        0.0s
+ => [internal] load metadata for docker.io/library/mysql:8.0                                                                                                2.9s
+ => [internal] load .dockerignore                                                                                                                           0.1s
+ => => transferring context: 2B                                                                                                                             0.0s
+ => [internal] load build context                                                                                                                           0.1s
+ => => transferring context: 178B                                                                                                                           0.0s
+ => [1/2] FROM docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                         90.5s
+ => => resolve docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                          0.1s
+ => => sha256:ab24264a27e9ec0085b30b83b81272417504c9e231d006975e9956af3526a3ab 5.33kB / 5.33kB                                                              0.6s
+ => => sha256:96d30d9fbee877d823d9807f43df6c030983d61d7a645d0f5ac2c7154a8abd12 120B / 120B                                                                  0.8s
+ => => sha256:49ec2dab01d93d549839d59c815b48a834beca654fc9d45a86eaddc8fd82cc5a 129.37MB / 129.37MB                                                         80.0s
+ => => sha256:7534d1db9f8dcc7acdd28f0655c93bd0b045dee128866ff2809c833a6462eaf1 316B / 316B                                                                  1.4s
+ => => sha256:a63160a5eda1f2bc97de740813d14908519eba5d1d59da5f7f6934126d33ce17 49.93MB / 49.93MB                                                           82.5s
+ => => sha256:297d04cfe4705c95a7d1a6abb5831e3637edfebdb6b639661c8c66ff2220cd64 2.61kB / 2.61kB                                                              0.8s
+ => => sha256:e3e5d1ac74c19e81a17008c972f1ca25e9c4dc509307c3eee1382e7301f0f7a4 783.56kB / 783.56kB                                                          1.9s
+ => => sha256:6ef6c7b50a938e4f81a40ed970b0a1b4d6409d55032d50c0d8a30042b484226f 884B / 884B                                                                  0.8s
+ => => sha256:4c8a3e0d4e4b216b443a3125ae3f947d8d0e9df399ba4af9bbb5823703c95c1f 335B / 335B                                                                  0.5s
+ => => sha256:edf85873f64e24f7d5f7e8a2fc498afd54aa646dbf1bc7d5a2f1bf03b096d973 47.31MB / 47.31MB                                                           81.1s
+ => => sha256:0d74d296605b0eb8f94dd83441a08a413f4ae4f2aafa9e7d1e2da5adcdade645 6.17MB / 6.17MB                                                              8.3s
+ => => extracting sha256:edf85873f64e24f7d5f7e8a2fc498afd54aa646dbf1bc7d5a2f1bf03b096d973                                                                   0.8s
+ => => extracting sha256:6ef6c7b50a938e4f81a40ed970b0a1b4d6409d55032d50c0d8a30042b484226f                                                                   0.0s
+ => => extracting sha256:e3e5d1ac74c19e81a17008c972f1ca25e9c4dc509307c3eee1382e7301f0f7a4                                                                   0.1s
+ => => extracting sha256:0d74d296605b0eb8f94dd83441a08a413f4ae4f2aafa9e7d1e2da5adcdade645                                                                   0.2s
+ => => extracting sha256:297d04cfe4705c95a7d1a6abb5831e3637edfebdb6b639661c8c66ff2220cd64                                                                   0.0s
+ => => extracting sha256:4c8a3e0d4e4b216b443a3125ae3f947d8d0e9df399ba4af9bbb5823703c95c1f                                                                   0.0s
+ => => extracting sha256:a63160a5eda1f2bc97de740813d14908519eba5d1d59da5f7f6934126d33ce17                                                                   0.6s
+ => => extracting sha256:7534d1db9f8dcc7acdd28f0655c93bd0b045dee128866ff2809c833a6462eaf1                                                                   0.0s
+ => => extracting sha256:49ec2dab01d93d549839d59c815b48a834beca654fc9d45a86eaddc8fd82cc5a                                                                   3.5s
+ => => extracting sha256:ab24264a27e9ec0085b30b83b81272417504c9e231d006975e9956af3526a3ab                                                                   0.0s
+ => => extracting sha256:96d30d9fbee877d823d9807f43df6c030983d61d7a645d0f5ac2c7154a8abd12                                                                   0.0s
+ => [2/2] COPY init.sql /docker-entrypoint-initdb.d/                                                                                                        0.8s
+ => exporting to image                                                                                                                                      6.1s
+ => => exporting layers                                                                                                                                     0.3s
+ => => exporting manifest sha256:3d19cf935fc6a570954b8389bada65666bff858f7db81223f7478ce83293c39b                                                           0.0s
+ => => exporting config sha256:ef11328ebadc0aa270fda2b64f018bd60fbbe8c37e664f422e20679d54bf7832                                                             0.0s
+ => => exporting attestation manifest sha256:2db5b13bb07a44b9b154b4c2dfbea02bab3271d492a539ce27663c94b4f86204                                               0.1s
+ => => exporting manifest list sha256:21bfa767e52b4eab7e355512537bae1816fa9e71dcd45a8c8bb4536200629f41                                                      0.0s
+ => => naming to docker.io/library/mysql_image:latest                                                                                                       0.0s
+ => => unpacking to docker.io/library/mysql_image:latest                                                                                                    5.5s
+
+ 3 warnings found (use docker --debug to expand):
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 5)
+ - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "MY_SQL_ROOT_PASSWORD") (line 5)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 6)
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/vo61v6n2ub78v455t1cq09434
+PS D:\docker\project\3.Docker_App_Network> docker network create nadeeka_network                      
+ea41219740e614f25fb742af04c8a592c2180c2cad164a33e76f27f28b01d06e
+PS D:\docker\project\3.Docker_App_Network> docker network ls
+NETWORK ID     NAME              DRIVER    SCOPE
+193f495fe55b   bridge            bridge    local
+7e92972f7c58   host              host      local
+ea41219740e6   nadeeka_network   bridge    local
+159c82b68f21   none              null      local
+PS D:\docker\project\3.Docker_App_Network> docker run -p 5000:5000 flask_container --network nadeeka_network flask_image
+Unable to find image 'flask_container:latest' locally
+docker: Error response from daemon: failed to resolve reference "docker.io/library/flask_container:latest": failed to do request: Head "https://registry-1.docker.io/v2/library/flask_container/manifests/latest": dialing registry-1.docker.io:443 container via direct connection because Docker Desktop has no HTTPS proxy: connecting to registry-1.docker.io:443: dial tcp: lookup registry-1.docker.io: no such host
+
+Run 'docker run --help' for more information
+
+What's next:
+    Debug this container error with Gordon → docker ai "help me fix this container error"
+PS D:\docker\project\3.Docker_App_Network> docker run -p 5000:5000 flask_container --network nadeeka_network mysql_image
+Unable to find image 'flask_container:latest' locally
+docker: Error response from daemon: pull access denied for flask_container, repository does not exist or may require 'docker login'
+
+Run 'docker run --help' for more information
+
+What's next:
+    Debug this container error with Gordon → docker ai "help me fix this container error"
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 3307:3306  mysql_container --network nadeeka_network mysql_image
+Unable to find image 'mysql_container:latest' locally
+docker: Error response from daemon: pull access denied for mysql_container, repository does not exist or may require 'docker login'
+
+Run 'docker run --help' for more information
+
+What's next:
+    Debug this container error with Gordon → docker ai "help me fix this container error"
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 3307:3306  mysql_container --network nadeeka_network mysql_image
+Unable to find image 'mysql_container:latest' locally
+docker: Error response from daemon: pull access denied for mysql_container, repository does not exist or may require 'docker login'
+
+Run 'docker run --help' for more information
+
+What's next:
+    Debug this container error with Gordon → docker ai "help me fix this container error"
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 3307:3306  --name mysql_container --network nadeeka_network mysql_image
+4878ea1c0d78538495197f7d88862d78e79435ea4f64cb42deb42e0d9e646c96
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/.                                                   
+[+] Building 7.6s (7/7) FINISHED                                                                                                                                            docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                                                        0.0s
+ => => transferring dockerfile: 358B                                                                                                                                                        0.0s
+ => [internal] load metadata for docker.io/library/mysql:8.0                                                                                                                                1.6s
+ => [internal] load .dockerignore                                                                                                                                                           0.0s
+ => => transferring context: 2B                                                                                                                                                             0.0s
+ => [internal] load build context                                                                                                                                                           0.0s
+ => => transferring context: 30B                                                                                                                                                            0.0s
+ => [1/2] FROM docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                                                          0.1s
+ => => resolve docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                                                          0.0s
+ => CACHED [2/2] COPY init.sql /docker-entrypoint-initdb.d/                                                                                                                                 0.0s
+ => exporting to image                                                                                                                                                                      5.6s
+ => => exporting layers                                                                                                                                                                     0.0s
+ => => exporting manifest sha256:ef8c6577d463e8e2e99cd94e509a48be0009096c7a3c36ff47de048f4d172916                                                                                           0.0s
+ => => exporting config sha256:0995b9f2d3113b8712f2ce0cbd5cfd975189f66de51e3f1512cf09bd809c05f6                                                                                             0.0s
+ => => exporting attestation manifest sha256:a1009bdab6daac5b835c1df2030a2d6ffdfc43bd01cf66a8058deb79a8507a65                                                                               0.1s
+ => => exporting manifest list sha256:0cfaf5f2785e98e03a0f1bd4dbab371f9308bf7b27ae6b8f40cebcbe27f345b3                                                                                      0.0s
+ => => naming to docker.io/library/mysql_image:latest                                                                                                                                       0.0s
+ => => unpacking to docker.io/library/mysql_image:latest                                                                                                                                    5.4s
+
+ 3 warnings found (use docker --debug to expand):
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 5)
+ - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "MYSQL_ROOT_PASSWORD") (line 5)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 6)
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/hyel7wjwcruni74g4f42264q6
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 3307:3306  --name mysql_container --network nadeeka_network mysql_image
+f79aa75f0caf3600a8e902763405c0d95dc366df61be13da235ec1ee1c123410
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/.                                                   
+[+] Building 7.6s (7/7) FINISHED                                                                                                            docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                        0.0s
+ => => transferring dockerfile: 358B                                                                                                                        0.0s
+ => [internal] load metadata for docker.io/library/mysql:8.0                                                                                                1.2s
+ => [internal] load .dockerignore                                                                                                                           0.0s
+ => => transferring context: 2B                                                                                                                             0.0s
+ => [internal] load build context                                                                                                                           0.0s
+ => => transferring context: 169B                                                                                                                           0.0s
+ => CACHED [1/2] FROM docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                   0.1s
+ => => resolve docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                          0.1s
+ => [2/2] COPY init.sql /docker-entrypoint-initdb.d/                                                                                                        0.1s
+ => exporting to image                                                                                                                                      5.9s
+ => => exporting layers                                                                                                                                     0.2s
+ => => exporting manifest sha256:ae75ecda80a3dd78cae3b024dab22275597e531f7ae247a0ad32c3705ff35249                                                           0.0s
+ => => exporting config sha256:16614711c1c107c3fc00e0042c8d5ecb5c2371d85cbf8dd530c15a1cb4758c93                                                             0.0s
+ => => exporting attestation manifest sha256:bdfbf9348726b27f29289236dbc4043a1aeb4992629c1bd8850f5fe5627f22f8                                               0.1s
+ => => exporting manifest list sha256:b15ac2416f04cf21be70a9acca00ec3c2a2c585d93ece861c69c0b606cf34dca                                                      0.0s
+ => => naming to docker.io/library/mysql_image:latest                                                                                                       0.0s
+ => => unpacking to docker.io/library/mysql_image:latest                                                                                                    5.4s
+
+ 3 warnings found (use docker --debug to expand):
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 5)
+ - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "MYSQL_ROOT_PASSWORD") (line 5)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 6)
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/jzd8y0f501hz2bmhz6al66nxi
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 3307:3306  --name mysql_container --network nadeeka_network mysql_image
+e96db171d32da00db5420008006568a984ad0b83946f3553f833296131b56817
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 3307:3306  --name mysql_container --network nadeeka_network mysql_image
+Unable to find image 'mysql_image:latest' locally
+docker: Error response from daemon: pull access denied for mysql_image, repository does not exist or may require 'docker login'
+
+Run 'docker run --help' for more information
+
+What's next:
+    Debug this container error with Gordon → docker ai "help me fix this container error"
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/.                                                   
+[+] Building 6.8s (7/7) FINISHED                                                                                                            docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                        0.0s
+ => => transferring dockerfile: 358B                                                                                                                        0.0s
+ => [internal] load metadata for docker.io/library/mysql:8.0                                                                                                0.7s
+ => [internal] load .dockerignore                                                                                                                           0.0s
+ => => transferring context: 2B                                                                                                                             0.0s
+ => [internal] load build context                                                                                                                           0.0s
+ => => transferring context: 169B                                                                                                                           0.0s
+ => [1/2] FROM docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                          0.1s
+ => => resolve docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                          0.1s
+ => CACHED [2/2] COPY init.sql /docker-entrypoint-initdb.d/                                                                                                 0.0s
+ => exporting to image                                                                                                                                      5.7s
+ => => exporting layers                                                                                                                                     0.0s
+ => => exporting manifest sha256:ae75ecda80a3dd78cae3b024dab22275597e531f7ae247a0ad32c3705ff35249                                                           0.0s
+ => => exporting config sha256:16614711c1c107c3fc00e0042c8d5ecb5c2371d85cbf8dd530c15a1cb4758c93                                                             0.0s
+ => => exporting attestation manifest sha256:61e2880ddd994ca3a4550fa8d8c1c202d715cabc7852e2c75c957a0e737954e8                                               0.1s
+ => => exporting manifest list sha256:cc6eac2265645033038ff02a959898d7d7371973fe0cd1500f9f06cd20dde423                                                      0.0s
+ => => naming to docker.io/library/mysql_image:latest                                                                                                       0.0s
+ => => unpacking to docker.io/library/mysql_image:latest                                                                                                    5.4s
+
+ 3 warnings found (use docker --debug to expand):
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 5)
+ - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "MYSQL_ROOT_PASSWORD") (line 5)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 6)
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/1ejrjvgdixedz4b5gvyqdi59x
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/.
+[+] Building 7.0s (7/7) FINISHED                                                                                                            docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                        0.0s
+ => => transferring dockerfile: 358B                                                                                                                        0.0s
+ => [internal] load metadata for docker.io/library/mysql:8.0                                                                                                0.7s
+ => [internal] load .dockerignore                                                                                                                           0.1s
+ => => transferring context: 2B                                                                                                                             0.0s
+ => [internal] load build context                                                                                                                           0.0s
+ => => transferring context: 171B                                                                                                                           0.0s
+ => CACHED [1/2] FROM docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                   0.1s
+ => => resolve docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                          0.1s
+ => [2/2] COPY init.sql /docker-entrypoint-initdb.d/                                                                                                        0.1s
+ => exporting to image                                                                                                                                      5.8s
+ => => exporting layers                                                                                                                                     0.2s
+ => => exporting manifest sha256:85afd4d9ff618d71e6ec07c793011a2286b8e17d18106091d7bd8ff213b793c9                                                           0.0s
+ => => exporting config sha256:303f48d3a7e3ca61322ac9216f52975a29bfc56738080eb7b7118f2daf6d9f42                                                             0.0s
+ => => exporting attestation manifest sha256:ccfddf9ebf4240712213772847d269dbf9b252da0b6a80a74cb3f5c02d33ea3c                                               0.1s
+ => => exporting manifest list sha256:b105b68e56d60491a946b6740014e55b1adeeec04122417a3598aa72fdf0b4e9                                                      0.0s
+ => => naming to docker.io/library/mysql_image:latest                                                                                                       0.0s
+ => => unpacking to docker.io/library/mysql_image:latest                                                                                                    5.4s
+
+ 3 warnings found (use docker --debug to expand):
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 5)
+ - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "MYSQL_ROOT_PASSWORD") (line 5)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 6)
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/rq8mk76s56hbfwpxuwws3wfdc
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 3307:3306  --name mysql_container --network nadeeka_network mysql_image
+d053b45a4c88c23d43dc7f53e7af65992b5cced2b4b868bcbb285984ff2a89fd
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/.                                                   
+[+] Building 9.0s (7/7) FINISHED                                                                                                            docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                        0.1s
+ => => transferring dockerfile: 360B                                                                                                                        0.0s
+ => [internal] load metadata for docker.io/library/mysql:8.0                                                                                                1.2s
+ => [internal] load .dockerignore                                                                                                                           0.0s
+ => => transferring context: 2B                                                                                                                             0.0s
+ => [internal] load build context                                                                                                                           0.1s
+ => => transferring context: 176B                                                                                                                           0.0s
+ => CACHED [1/2] FROM docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                   0.1s
+ => => resolve docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                          0.1s
+ => [2/2] COPY init.sql /docker-entrypoint-initdb.d/                                                                                                        0.2s
+ => exporting to image                                                                                                                                      6.5s
+ => => exporting layers                                                                                                                                     0.3s
+ => => exporting manifest sha256:ad3a5298aafb1fecfca502c7341987802c4e173c32ceccadb880ef4330353230                                                           0.1s
+ => => exporting config sha256:815e07a21dcb983b0a80e01adbeb3c688abd33184c61c432e8a24f46bd541e55                                                             0.1s
+ => => exporting attestation manifest sha256:c42efa14ec0d9e16d958a0ad4633c4a623d89ff626450a6207e17572a7a0f029                                               0.1s
+ => => exporting manifest list sha256:dd8e1254a7c1bb0572fc9b2728993188b35ba3f09f59214e0bc863e97317f7ef                                                      0.1s
+ => => naming to docker.io/library/mysql_image:latest                                                                                                       0.0s
+ => => unpacking to docker.io/library/mysql_image:latest                                                                                                    5.8s
+
+ 3 warnings found (use docker --debug to expand):
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 5)
+ - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "MYSQL_ROOT_PASSWORD") (line 5)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 6)
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/w506ycqdomxq5izybnhc0h9ky
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 3307:3306  --name mysql_container --network nadeeka_network mysql_image
+44de4ce546012f631db0ee4c96965a553c3df882112d96bb11e46cb8e3d8f3fd
+PS D:\docker\project\3.Docker_App_Network> docker build -t mysql_image MySQL/.                                                   
+[+] Building 6.8s (7/7) FINISHED                                                                                                            docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                        0.0s
+ => => transferring dockerfile: 356B                                                                                                                        0.0s
+ => [internal] load metadata for docker.io/library/mysql:8.0                                                                                                0.8s
+ => [internal] load .dockerignore                                                                                                                           0.0s
+ => => transferring context: 2B                                                                                                                             0.0s
+ => [1/2] FROM docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                          0.1s
+ => => resolve docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                          0.1s
+ => [internal] load build context                                                                                                                           0.0s
+ => => transferring context: 30B                                                                                                                            0.0s
+ => CACHED [2/2] COPY init.sql /docker-entrypoint-initdb.d/                                                                                                 0.0s
+ => exporting to image                                                                                                                                      5.5s
+ => => exporting layers                                                                                                                                     0.0s
+ => => exporting manifest sha256:1d01fc244563c3f379388f871a93fdbd12fb1347938fc75490cd4cb0ebfeed7c                                                           0.0s
+ => => exporting config sha256:bb5c8bc5c8e2c7c5f3583bed7defc801dba0bbc630e92f9250321d1c29fdfd2b                                                             0.1s
+ => => exporting attestation manifest sha256:eba839f159826176552e02912a21c65e821522fd3928783e5ec5e9a39b4aa192                                               0.1s
+ => => exporting manifest list sha256:e8c94db48855502bc6d814c3fd0ae2e65d214bd665a6dcf602e23f2ece51b0b2                                                      0.1s
+ => => naming to docker.io/library/mysql_image:latest                                                                                                       0.0s
+ => => unpacking to docker.io/library/mysql_image:latest                                                                                                    5.2s
+
+ 1 warning found (use docker --debug to expand):
+ - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "MYSQL_ROOT_PASSWORD") (line 5)
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/rpe3ynd56q2g3ooqyayswknx2
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 3307:3306  --name mysql_container --network nadeeka_network mysql_image
+70a9d59bbbc7b674eae7a7a58fb3e34a0c3d928d25f2943da3896f667b9323e2
+PS D:\docker\project\3.Docker_App_Network> 
+PS D:\docker\project\3.Docker_App_Network> docker exec -it mysql_container mysql -u root -p
+Enter password: 
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 11
+Server version: 8.0.46 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2026, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> show databases;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| moviesdb           |
+| mysql              |
+| performance_schema |
+| sys                |
++--------------------+
+5 rows in set (0.09 sec)
+
+mysql> use moviesdb;
+Reading table information for completion of table and column names
+You can turn off this feature to get a quicker startup with -A
+
+Database changed
+mysql> select * from users;
+Empty set (0.01 sec)
+
+mysql> 
+
+
+
+-------------------
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/yto3jek2gk0hzqjan987xo0iu
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 5000:5000 --name flask_app_container --network nadeeka_network flask_image
+5a3aae442df971fe5b5fbe21a8112a6ffdea4381b2c0937d89530fe823e11df3
+PS D:\docker\project\3.Docker_App_Network> ^C
+PS D:\docker\project\3.Docker_App_Network> docker build -t flask_image Flask/.                                                      
+[+] Building 13.2s (9/9) FINISHED                                                                                                                                                                             docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                                                                                          0.0s
+ => => transferring dockerfile: 588B                                                                                                                                                                                          0.0s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                                                                                                                                            0.7s
+ => [internal] load .dockerignore                                                                                                                                                                                             0.1s
+ => => transferring context: 2B                                                                                                                                                                                               0.0s
+ => [1/4] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                                      0.1s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                                      0.0s
+ => [internal] load build context                                                                                                                                                                                             0.0s
+ => => transferring context: 1.10kB                                                                                                                                                                                           0.0s
+ => CACHED [2/4] WORKDIR /app                                                                                                                                                                                                 0.0s
+ => [3/4] COPY . /app                                                                                                                                                                                                         0.1s
+ => [4/4] RUN pip install --no-cache-dir -r requirements.txt                                                                                                                                                                  8.8s
+ => exporting to image                                                                                                                                                                                                        3.1s 
+ => => exporting layers                                                                                                                                                                                                       1.3s 
+ => => exporting manifest sha256:a90c089712b046457fcf66192073a8f4fcaa333ab3571da2f56ad44261c15217                                                                                                                             0.0s 
+ => => exporting config sha256:cedda4ec1426945adc78aa86931cc5989a7469ce50afcedfb95110d78655c5fc                                                                                                                               0.0s 
+ => => exporting attestation manifest sha256:f0e5c660497fd2b636068836b03f2d459954d629d1bd0c994f9ea28754203641                                                                                                                 0.1s 
+ => => exporting manifest list sha256:3070e21e0c84927878a9a93f9962ac6db68ed7c79f035b7ea21a161eaf4e9f13                                                                                                                        0.0s
+ => => naming to docker.io/library/flask_image:latest                                                                                                                                                                         0.0s
+ => => unpacking to docker.io/library/flask_image:latest                                                                                                                                                                      1.6s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/kgkiktx1xv2d4twcnu6qpo0jc
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 5000:5000 --name flask_app_container --network nadeeka_network flask_image
+82f9c2997f87010b7f4ca8735fbf7cf5ee82d2e780f4bbe713d89373e038da58
+PS D:\docker\project\3.Docker_App_Network> docker build -t flask_image Flask/.                                                      
+[+] Building 12.4s (9/9) FINISHED                                                                                                                                                                             docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                                                                                          0.1s
+ => => transferring dockerfile: 588B                                                                                                                                                                                          0.0s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                                                                                                                                            1.3s
+ => [internal] load .dockerignore                                                                                                                                                                                             0.0s
+ => => transferring context: 2B                                                                                                                                                                                               0.0s
+ => [1/4] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                                      0.0s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                                      0.0s
+ => [internal] load build context                                                                                                                                                                                             0.0s
+ => => transferring context: 1.10kB                                                                                                                                                                                           0.0s
+ => CACHED [2/4] WORKDIR /app                                                                                                                                                                                                 0.0s
+ => [3/4] COPY . /app                                                                                                                                                                                                         0.1s
+ => [4/4] RUN pip install --no-cache-dir -r requirements.txt                                                                                                                                                                  7.7s
+ => exporting to image                                                                                                                                                                                                        2.9s 
+ => => exporting layers                                                                                                                                                                                                       1.2s 
+ => => exporting manifest sha256:4ebc35d3330dbe222846518747d2a04e57e78affa0a3b67e97680d6363f5236c                                                                                                                             0.0s 
+ => => exporting config sha256:456bdf820f762e75509ab27deb0b41df6ed50c486ce8fd57080a09db47a9271d                                                                                                                               0.0s 
+ => => exporting attestation manifest sha256:2d7e8f3d79bcd08b7708afac468c708967e2c4b1b7fe60960b490a2b47a11311                                                                                                                 0.0s 
+ => => exporting manifest list sha256:1513d660008ddfac8bddd72548c70c13ebfc3c7f27a1740ffdfc0d34883e24b4                                                                                                                        0.0s
+ => => naming to docker.io/library/flask_image:latest                                                                                                                                                                         0.0s
+ => => unpacking to docker.io/library/flask_image:latest                                                                                                                                                                      1.5s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/yhpmsyeco97fdmjx3li0v3osv
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 5000:5000 --name flask_app_container --network nadeeka_network flask_image
+1d9adfb576178bbe344c29b1154db8de9e4788d3586c6907a71fc9b05d9cb035
+PS D:\docker\project\3.Docker_App_Network> docker build -t flask_image Flask/.                                                      
+[+] Building 12.9s (9/9) FINISHED                                                                                                                                                                             docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                                                                                          0.0s
+ => => transferring dockerfile: 588B                                                                                                                                                                                          0.0s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                                                                                                                                            0.8s
+ => [internal] load .dockerignore                                                                                                                                                                                             0.0s
+ => => transferring context: 2B                                                                                                                                                                                               0.0s
+ => [internal] load build context                                                                                                                                                                                             0.0s
+ => => transferring context: 1.07kB                                                                                                                                                                                           0.0s
+ => [1/4] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                                      0.0s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                                      0.0s
+ => CACHED [2/4] WORKDIR /app                                                                                                                                                                                                 0.0s
+ => [3/4] COPY . /app                                                                                                                                                                                                         0.1s
+ => [4/4] RUN pip install --no-cache-dir -r requirements.txt                                                                                                                                                                  8.7s
+ => exporting to image                                                                                                                                                                                                        2.9s 
+ => => exporting layers                                                                                                                                                                                                       1.2s 
+ => => exporting manifest sha256:041d63026ea36147cea0808fe1e706608b6e8712e3169c30803f6f46fa5bff3d                                                                                                                             0.0s 
+ => => exporting config sha256:34301d84099e123fe175981d150b639ab236bedf9b31aaaf144b94f95f40eb45                                                                                                                               0.0s 
+ => => exporting attestation manifest sha256:d86c297d06f5fc91124a42ec27745492654e0da56acc517e3f5572f837a24776                                                                                                                 0.1s 
+ => => exporting manifest list sha256:76dcff0f0dd8707ec9409a1c89934ba6663a01f36f10bdd22339f717168ba97e                                                                                                                        0.0s
+ => => naming to docker.io/library/flask_image:latest                                                                                                                                                                         0.0s
+ => => unpacking to docker.io/library/flask_image:latest                                                                                                                                                                      1.5s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/n1mkl079ys5qiwt8own71ipxb
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 5000:5000 --name flask_app_container --network nadeeka_network flask_image
+1d3077e7a57316619aef7ebce316d2758c71a21d1234df679778b8228714de0a
+PS D:\docker\project\3.Docker_App_Network> docker build -t flask_image Flask/.                                                      
+[+] Building 13.4s (9/9) FINISHED                                                                                                                                                                             docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                                                                                          0.0s
+ => => transferring dockerfile: 588B                                                                                                                                                                                          0.0s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                                                                                                                                            1.3s
+ => [internal] load .dockerignore                                                                                                                                                                                             0.0s
+ => => transferring context: 2B                                                                                                                                                                                               0.0s
+ => [1/4] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                                      0.1s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                                      0.0s
+ => [internal] load build context                                                                                                                                                                                             0.0s
+ => => transferring context: 1.08kB                                                                                                                                                                                           0.0s
+ => CACHED [2/4] WORKDIR /app                                                                                                                                                                                                 0.0s
+ => [3/4] COPY . /app                                                                                                                                                                                                         0.1s
+ => [4/4] RUN pip install --no-cache-dir -r requirements.txt                                                                                                                                                                  8.4s
+ => exporting to image                                                                                                                                                                                                        3.1s 
+ => => exporting layers                                                                                                                                                                                                       1.1s 
+ => => exporting manifest sha256:10bca3f5facaac19833d9ab2615f56c87d971af610d9cc33143abb99f76339f0                                                                                                                             0.0s 
+ => => exporting config sha256:adbc413117ca29aa060ffa73993d17ba3234bb1c9bbf6815828819ee8d785fd1                                                                                                                               0.0s 
+ => => exporting attestation manifest sha256:417a4966ee452b61865c00a9a18b6f9a943fa9cbd1e58995e30026e4c4cbc58a                                                                                                                 0.1s 
+ => => exporting manifest list sha256:bc22b1a19b7414d780746ebdee329510828aee4a9f3e352f0cb5f54930dbab2b                                                                                                                        0.0s
+ => => naming to docker.io/library/flask_image:latest                                                                                                                                                                         0.0s
+ => => unpacking to docker.io/library/flask_image:latest                                                                                                                                                                      1.7s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/qgjdir5mh94iyl8vdrhlk7qaa
+PS D:\docker\project\3.Docker_App_Network> docker run -dp 5000:5000 --name flask_app_container --network nadeeka_network flask_image
+00e68e866678851583171dd901b802bcf5f55706335d97216c940e9a836250e7
+PS D:\docker\project\3.Docker_App_Network> 
+
+PS D:\docker\project\3.Docker_App_Network> docker exec -it mysql_container mysql -u root -p
+Enter password: 
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 17
+Server version: 8.0.46 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2026, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> show databases
+    -> ;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| moviesdb           |
+| mysql              |
+| performance_schema |
+| sys                |
++--------------------+
+5 rows in set (0.01 sec)
+
+mysql> use moviesdb
+Reading table information for completion of table and column names
+You can turn off this feature to get a quicker startup with -A
+
+Database changed
+mysql> show tabels;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'tabels' at line 1
+mysql> show tabels
+    -> ;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'tabels' at line 1
+mysql> show tabel
+    -> ;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'tabel' at line 1
+mysql> select * from users
+    -> ;
++----+----------+-------------+
+| id | city     | temperature |
++----+----------+-------------+
+|  1 | New York |          25 |
+|  2 | New York |          25 |
+|  3 | New York |          25 |
++----+----------+-------------+
+3 rows in set (0.00 sec)
+
+mysql> 
