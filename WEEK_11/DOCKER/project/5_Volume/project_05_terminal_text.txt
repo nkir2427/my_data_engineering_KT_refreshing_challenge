@@ -1,0 +1,33 @@
+PS D:\docker> cd project/5_Volume
+PS D:\docker\project\5_Volume> docker build -t mysql_image_volume MySQL/.
+[+] Building 9.4s (7/7) FINISHED                                                                                                                                                             docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                                                                         0.0s
+ => => transferring dockerfile: 356B                                                                                                                                                                         0.0s
+ => [internal] load metadata for docker.io/library/mysql:8.0                                                                                                                                                 1.8s
+ => [internal] load .dockerignore                                                                                                                                                                            0.1s
+ => => transferring context: 2B                                                                                                                                                                              0.0s
+ => [internal] load build context                                                                                                                                                                            0.0s
+ => => transferring context: 30B                                                                                                                                                                             0.0s
+ => [1/2] FROM docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                                                                           0.1s
+ => => resolve docker.io/library/mysql:8.0@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b                                                                                           0.1s
+ => CACHED [2/2] COPY init.sql /docker-entrypoint-initdb.d/                                                                                                                                                  0.0s
+ => exporting to image                                                                                                                                                                                       7.2s
+ => => exporting layers                                                                                                                                                                                      0.0s
+ => => exporting manifest sha256:1d01fc244563c3f379388f871a93fdbd12fb1347938fc75490cd4cb0ebfeed7c                                                                                                            0.0s
+ => => exporting config sha256:bb5c8bc5c8e2c7c5f3583bed7defc801dba0bbc630e92f9250321d1c29fdfd2b                                                                                                              0.0s
+ => => exporting attestation manifest sha256:2386ad2e095941fc91f5247c95056cb65566eff55b583199294dd2c75f39adb4                                                                                                0.1s
+ => => exporting manifest list sha256:ff897430180a25ff60e5019b51ebd23ae28894dc1f6771d795f1353251b98883                                                                                                       0.0s
+ => => naming to docker.io/library/mysql_image_volume:latest                                                                                                                                                 0.0s
+ => => unpacking to docker.io/library/mysql_image_volume:latest                                                                                                                                              6.9s
+
+ 1 warning found (use docker --debug to expand):
+ - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "MYSQL_ROOT_PASSWORD") (line 5)
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/nilwrcs3mmqxg64dx619qk95y
+PS D:\docker\project\5_Volume> docker run -dp 3307:3306 --name mysql_container_volume -v nadee_volume:/var/lib/mysql mysql_image_volume
+15a5ca3b08975853c4a2c09897659a45c0bb56ce1c7e9c4c5661210e79b047c1
+PS D:\docker\project\5_Volume> docker run -dp 3307:3306 --name mysql_container_volume mysql_image_volume                               
+d2c077afe1877f965f8d370e8404ddd93b1cd05dbe6c5eda599931d22912a93d
+PS D:\docker\project\5_Volume> docker run -dp 3307:3306 --name mysql_container_volume -v nadee_volume:/var/lib/mysql mysql_image_volume
+5c5d2346bfc85bccc21ef81fa0b69fdf855f1acf2a2efa42827d625c79b703d5
+PS D:\docker\project\5_Volume> 

@@ -1,0 +1,89 @@
+. : File C:\Users\User\Documents\WindowsPowerShell\profile.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at 
+https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:3
++ . 'C:\Users\User\Documents\WindowsPowerShell\profile.ps1'
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS D:\docker> cd project/4_Docker_Compose
+PS D:\docker\project\4_Docker_Compose> docker-compose up -d
+validating D:\docker\project\4_Docker_Compose\docker-compose.yml: services.flask_container.depends_on.ports must be a mapping
+PS D:\docker\project\4_Docker_Compose> docker-compose up -d
+validating D:\docker\project\4_Docker_Compose\docker-compose.yml: services.mysql_container.environment must be a mapping
+PS D:\docker\project\4_Docker_Compose> docker-compose up -d
+WARN[0000] D:\docker\project\4_Docker_Compose\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion 
+[+] up 1/1
+ ✔ Image mysql:8.0 Pulled                                                                                                                                                                                    13.4s
+[+] Building 0.3s (1/1) FINISHED                                                                                                                                                                                  
+ => [internal] load local bake definitions                                                                                                                                                                   0.0s
+ => => reading from stdin 603B                                                                                                                                                                               0.0s
+unable to prepare context: path "D:\\docker\\project\\4_Docker_Compose\\flask_app" not found
+
+PS D:\docker\project\4_Docker_Compose> docker-compose up -d
+WARN[0000] D:\docker\project\4_Docker_Compose\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion 
+[+] Building 4.2s (11/11) FINISHED                                                                                                                                                                                
+ => [internal] load local bake definitions                                                                                                                                                                   0.0s
+ => => reading from stdin 595B                                                                                                                                                                               0.0s
+ => [internal] load build definition from Dockerfile                                                                                                                                                         0.0s
+ => => transferring dockerfile: 588B                                                                                                                                                                         0.0s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                                                                                                                           1.3s
+ => [internal] load .dockerignore                                                                                                                                                                            0.0s
+ => => transferring context: 2B                                                                                                                                                                              0.0s
+ => [1/4] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                     0.1s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                     0.1s
+ => [internal] load build context                                                                                                                                                                            0.0s
+ => => transferring context: 93B                                                                                                                                                                             0.0s
+ => CACHED [2/4] WORKDIR /app                                                                                                                                                                                0.0s
+ => CACHED [3/4] COPY . /app                                                                                                                                                                                 0.0s
+ => CACHED [4/4] RUN pip install --no-cache-dir -r requirements.txt                                                                                                                                          0.0s
+ => exporting to image                                                                                                                                                                                       1.9s
+ => => exporting layers                                                                                                                                                                                      0.0s
+ => => exporting manifest sha256:f2cc558ec7acc7e53208502955cc525325af642c7b3c4f420e607a8c6e4e7b44                                                                                                            0.0s
+ => => exporting config sha256:e1b25c037ab308fa9eca26730f341179e40591b0e93f8bdf7a41fe269efe5f98                                                                                                              0.1s
+ => => exporting attestation manifest sha256:a4008e57d7ce8b3f324c5538c4a1cdaf5e33c9696cf55b896d6ce5f87e8dc45f                                                                                                0.1s
+ => => exporting manifest list sha256:651430cad234727d42f22a5b7f2863bd591dfc8b28521fa84e275ca893cdf364                                                                                                       0.0s
+ => => naming to docker.io/library/4_docker_compose-flask_container:latest                                                                                                                                   0.0s
+ => => unpacking to docker.io/library/4_docker_compose-flask_container:latest                                                                                                                                1.7s
+ => resolving provenance for metadata file                                                                                                                                                                   0.1s
+[+] up 4/4
+ ✔ Image 4_docker_compose-flask_container Built                                                                                                                                                               4.6s
+ ✔ Network 4_docker_compose_default       Created                                                                                                                                                             0.0s
+ ✔ Container mysql_container              Healthy                                                                                                                                                            31.8s
+ ✔ Container flask_container              Started                                                                                                                                                            31.3s
+PS D:\docker\project\4_Docker_Compose> docker compose down
+WARN[0000] D:\docker\project\4_Docker_Compose\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion 
+[+] down 3/3
+ ✔ Container flask_container        Removed                                                                                                                                                                   0.6s
+ ✔ Container mysql_container        Removed                                                                                                                                                                   1.9s
+ ✔ Network 4_docker_compose_default Removed                                                                                                                                                                   0.3s
+PS D:\docker\project\4_Docker_Compose> docker compose up -d --build
+WARN[0000] D:\docker\project\4_Docker_Compose\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion 
+[+] Building 2.1s (11/11) FINISHED                                                                                                                                                                                
+ => [internal] load local bake definitions                                                                                                                                                                   0.0s
+ => => reading from stdin 595B                                                                                                                                                                               0.0s
+ => [internal] load build definition from Dockerfile                                                                                                                                                         0.0s
+ => => transferring dockerfile: 588B                                                                                                                                                                         0.0s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                                                                                                                           1.4s
+ => [internal] load .dockerignore                                                                                                                                                                            0.0s
+ => => transferring context: 2B                                                                                                                                                                              0.0s
+ => [1/4] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                     0.0s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                     0.0s
+ => [internal] load build context                                                                                                                                                                            0.0s
+ => => transferring context: 93B                                                                                                                                                                             0.0s
+ => CACHED [2/4] WORKDIR /app                                                                                                                                                                                0.0s
+ => CACHED [3/4] COPY . /app                                                                                                                                                                                 0.0s
+ => CACHED [4/4] RUN pip install --no-cache-dir -r requirements.txt                                                                                                                                          0.0s
+ => exporting to image                                                                                                                                                                                       0.2s
+ => => exporting layers                                                                                                                                                                                      0.0s
+ => => exporting manifest sha256:f2cc558ec7acc7e53208502955cc525325af642c7b3c4f420e607a8c6e4e7b44                                                                                                            0.0s
+ => => exporting config sha256:e1b25c037ab308fa9eca26730f341179e40591b0e93f8bdf7a41fe269efe5f98                                                                                                              0.0s
+ => => exporting attestation manifest sha256:2d08783f90e2d143cb2698d0d69dc1e7f61d7b463470971e3ec13dd779234f9d                                                                                                0.0s
+ => => exporting manifest list sha256:862094852c9c74791be221879e5520112c52d1f48fd9ab59cc459983e21db53f                                                                                                       0.0s
+ => => naming to docker.io/library/4_docker_compose-flask_container:latest                                                                                                                                   0.0s
+ => => unpacking to docker.io/library/4_docker_compose-flask_container:latest                                                                                                                                0.0s
+ => resolving provenance for metadata file                                                                                                                                                                   0.0s
+[+] up 4/4
+ ✔ Image 4_docker_compose-flask_container Built                                                                                                                                                               2.3s
+ ✔ Network 4_docker_compose_default       Created                                                                                                                                                             0.0s
+ ✔ Container mysql_container              Healthy                                                                                                                                                            31.2s
+ ✔ Container flask_container              Started    

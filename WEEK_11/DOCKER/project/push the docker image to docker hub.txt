@@ -1,0 +1,39 @@
+PS D:\docker> cd project/2_Flask_App
+PS D:\docker\project\2_Flask_App> docker build -t nkir2427/custom_flask_image:0.0.1 .
+[+] Building 16.8s (10/10) FINISHED                                                                                                                                                          docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                                                                         0.1s
+ => => transferring dockerfile: 587B                                                                                                                                                                         0.1s
+ => [internal] load metadata for docker.io/library/python:3.8-slim                                                                                                                                           1.6s
+ => [auth] library/python:pull token for registry-1.docker.io                                                                                                                                                0.0s
+ => [internal] load .dockerignore                                                                                                                                                                            0.0s
+ => => transferring context: 2B                                                                                                                                                                              0.0s
+ => [1/4] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                     0.1s
+ => => resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f                                                                                     0.0s
+ => [internal] load build context                                                                                                                                                                            0.1s
+ => => transferring context: 16.38kB                                                                                                                                                                         0.0s
+ => CACHED [2/4] WORKDIR /app                                                                                                                                                                                0.0s
+ => [3/4] COPY . /app                                                                                                                                                                                        0.1s
+ => [4/4] RUN pip install --no-cache-dir -r requirement.txt                                                                                                                                                  7.3s
+ => exporting to image                                                                                                                                                                                       6.9s 
+ => => exporting layers                                                                                                                                                                                      1.4s 
+ => => exporting manifest sha256:07622ef21ccc3816510ab0f6d33d136a01aa132560c7318dd4a9630949cb071b                                                                                                            0.1s 
+ => => exporting config sha256:e977356bf0a59d879700500a70aa3bcc2dcd5cbc279487ba1de98b8ee957adf8                                                                                                              0.1s 
+ => => exporting attestation manifest sha256:ab1f801d2e2ca8efceb6909a0031082fb59b8e46bf61504b570c39493d671c0c                                                                                                0.1s 
+ => => exporting manifest list sha256:8bccde86f635626c94a41b5869613721df226796df82c9876d4f7ab27e216aa0                                                                                                       0.1s
+ => => naming to docker.io/nkir2427/custom_flask_image:0.0.1                                                                                                                                                 0.0s
+ => => unpacking to docker.io/nkir2427/custom_flask_image:0.0.1                                                                                                                                              5.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/owcfz1y2b1syfeesoj6tbtg57
+PS D:\docker\project\2_Flask_App> docker push nkir2427/custom_flask_image:0.0.1
+The push refers to repository [docker.io/nkir2427/custom_flask_image]
+030d7bdc20a6: Pushed 
+858d19d5b03d: Pushed 
+302e3ee49805: Pushed 
+44136fa355b3: Pushed 
+a3f1dfe736c5: Pushed 
+3971691a3637: Pushed 
+dca5f5d4a5e8: Pushed 
+b6312013c489: Pushed 
+42913177f761: Pushed 
+0.0.1: digest: sha256:8bccde86f635626c94a41b5869613721df226796df82c9876d4f7ab27e216aa0 size: 856
+PS D:\docker\project\2_Flask_App> 
